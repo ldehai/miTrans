@@ -2,6 +2,14 @@
 
 One-click browser translation extension (Manifest V3) using the free Google Translate web endpoint.
 
+## Load in Chrome or Edge
+
+1. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge.
+2. Turn on Developer mode.
+3. Click Load unpacked.
+4. Select this project folder.
+5. Pin MiTrans from the extensions menu if you want it visible in the toolbar.
+
 ## Usage
 
 - Click the extension icon to translate the current page.
